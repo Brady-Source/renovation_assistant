@@ -1,0 +1,18 @@
+Dataset images: 13
+Sample 0: image=(3, 4000, 2252), boxes=(3, 4), labels=[1, 1, 1]
+Sample 1: image=(3, 2252, 4000), boxes=(0, 4), labels=[]
+Sample 2: image=(3, 2252, 4000), boxes=(0, 4), labels=[]
+Sample 3: image=(3, 2252, 4000), boxes=(0, 4), labels=[]
+Sample 4: image=(3, 2252, 4000), boxes=(0, 4), labels=[]
+Sample 5: image=(3, 2252, 4000), boxes=(0, 4), labels=[]
+Sample 6: image=(3, 2252, 4000), boxes=(1, 4), labels=[1]
+Sample 7: image=(3, 2252, 4000), boxes=(2, 4), labels=[1, 1]
+Sample 8: image=(3, 2252, 4000), boxes=(1, 4), labels=[1]
+Sample 9: image=(3, 2252, 4000), boxes=(1, 4), labels=[1]
+Sample 10: image=(3, 2252, 4000), boxes=(1, 4), labels=[1]
+Sample 11: image=(3, 2252, 4000), boxes=(1, 4), labels=[1]
+Sample 12: image=(3, 2252, 4000), boxes=(1, 4), labels=[1]
+Total boxes: 11
+Batch image count: 2
+Batch target count: 2
+Detection dataset checkpoint: PASS

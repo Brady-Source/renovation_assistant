@@ -1,0 +1,42 @@
+Warning, cannot find cuda-compiled version of RoPE2D, using a slow pytorch version instead
+>> Loading a list of 2 images
+ - adding /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/raw/rooms/room_01/view_01.jpg with resolution 4000x2252 --> 224x224
+ - adding /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/raw/rooms/room_01/view_02.jpg with resolution 4000x2252 --> 224x224
+ (Found 2 images)
+View 1 tensor shape: (1, 3, 224, 224)
+View 2 tensor shape: (1, 3, 224, 224)
+Checkpoint: naver/DUSt3R_ViTLarge_BaseDecoder_224_linear
+Revision: fd3c21d15d5653493b7d8ae71e268fa60532540c
+Loading model; the first run may download weights...
+Model device: cuda:0
+Directed image pairs: 2
+>> Inference with model on 2 image pairs
+  0%|          | 0/2 [00:00<?, ?it/s]/home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/dust3r/dust3r/inference.py:44: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=bool(use_amp)):
+/home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/dust3r/dust3r/model.py:206: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/dust3r/dust3r/inference.py:48: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+ 50%|█████     | 1/2 [00:01<00:01,  1.82s/it]100%|██████████| 2/2 [00:01<00:00,  1.21it/s]100%|██████████| 2/2 [00:01<00:00,  1.02it/s]
+/home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/dust3r/dust3r/cloud_opt/base_opt.py:275: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+First paired-inference time: 1.966 seconds
+Peak PyTorch allocated GPU memory: 2068.8 MiB
+pred1 outputs:
+  pts3d: shape=(2, 224, 224, 3)
+  conf: shape=(2, 224, 224)
+pred2 outputs:
+  conf: shape=(2, 224, 224)
+  pts3d_in_other_view: shape=(2, 224, 224, 3)
+Two-view inference checkpoint: PASS
+Constructing the two-view scene...
+  - conf=1.97 for edge 0-1
+  - conf=1.71 for edge 1-0
+Scene pointmaps: 2
+Raw confidence threshold: 3.0
+View 1: retained 50174/50176 points
+View 2: retained 50155/50176 points
+Total exported points: 100329
+Saved point cloud: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/outputs/pointclouds/room_01_two_view_224.ply
+Saved preview: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/outputs/pointclouds/room_01_two_view_224_preview.png
+Point-cloud export checkpoint: PASS

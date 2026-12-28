@@ -1,0 +1,6 @@
+Mode: full
+Checkpoint epochs: 10
+wall-chip-03-screw_inserted: GT=1, displayed=2, tiles=1, time=0.040s, peak=482.8MiB
+negative_20261221_141353: GT=0, displayed=1, tiles=1, time=0.045s, peak=482.8MiB
+Saved results: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/outputs/detections/validation_clean10ep_full
+Validation inference comparison checkpoint: PASS

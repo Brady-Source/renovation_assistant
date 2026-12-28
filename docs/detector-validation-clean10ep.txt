@@ -1,0 +1,12 @@
+Checkpoint restored. Validation samples: ['wall-chip-03-screw_inserted', 'negative_20261221_141353']
+wall-chip-03-screw_inserted: ground-truth boxes=1, displayed predictions=2
+  Highest returned score: 0.9177
+negative_20261221_141353: ground-truth boxes=0, displayed predictions=1
+  Highest returned score: 0.4829
+wall-chip-03-screw_inserted: ground-truth boxes=1, displayed predictions=2
+  Highest returned score: 0.9177
+  Saved: wall-chip-03-screw_inserted_validation.png
+negative_20261221_141353: ground-truth boxes=0, displayed predictions=1
+  Highest returned score: 0.4829
+  Saved: negative_20261221_141353_validation.png
+Validation inference checkpoint: PASS

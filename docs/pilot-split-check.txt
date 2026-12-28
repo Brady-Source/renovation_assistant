@@ -1,0 +1,8 @@
+Inspect all 13 previews under:
+/home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/processed/pilot_one_class/overlays
+After checking the boxes and target-free images, type REVIEWED: train: 9 images, 6 positive, 3 negative
+val: 2 images, 1 positive, 1 negative
+test: 2 images, 1 positive, 1 negative
+Random seed: 42
+Manifest backup: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/splits/pilot_manifest.before_split_20261221_145843_023659.csv
+Pilot split checkpoint: PASS

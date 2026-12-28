@@ -1,0 +1,13 @@
+>> Loading a list of 8 images
+ - adding /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/raw/rooms/room_01_session_02/view_01.jpg with resolution 4000x2252 --> 224x224
+ - adding /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/raw/rooms/room_01_session_02/view_02.jpg with resolution 4000x2252 --> 224x224
+ - adding /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/raw/rooms/room_01_session_02/view_03.jpg with resolution 4000x2252 --> 224x224
+ - adding /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/raw/rooms/room_01_session_02/view_04.jpg with resolution 4000x2252 --> 224x224
+ - adding /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/raw/rooms/room_01_session_02/view_05.jpg with resolution 4000x2252 --> 224x224
+ - adding /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/raw/rooms/room_01_session_02/view_06.jpg with resolution 4000x2252 --> 224x224
+ - adding /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/raw/rooms/room_01_session_02/view_07.jpg with resolution 4000x2252 --> 224x224
+ - adding /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/raw/rooms/room_01_session_02/view_08.jpg with resolution 4000x2252 --> 224x224
+ (Found 8 images)
+Processed photographs: 8
+Saved contact sheet: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/outputs/diagnostics/room_01_session_02_224_inputs.png
+Reconstruction input checkpoint: PASS

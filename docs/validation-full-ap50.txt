@@ -1,0 +1,17 @@
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.00s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.01s).
+Accumulating evaluation results...
+DONE (t=0.00s).
+
+Inference mode: full
+Validation images: 2
+Ground-truth objects: 1
+AP50: 1.0000
+Saved: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/outputs/metrics/validation_clean10ep_full_ap50.json

@@ -1,0 +1,9 @@
+Python executable: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/.venv-dust3r/bin/python
+PyTorch: 2.11.0+cu128
+Torchvision: 0.26.0+cu128
+PyTorch CUDA runtime: 12.8
+CUDA available: True
+GPU: NVIDIA GeForce RTX 5060 Ti
+Compute capability: (12, 0)
+GPU matrix multiplication: PASS
+Torchvision GPU NMS: PASS

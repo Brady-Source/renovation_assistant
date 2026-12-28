@@ -1,0 +1,11 @@
+/home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/dust3r/dust3r/cloud_opt/base_opt.py:275: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+Python: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/.venv-dust3r/bin/python
+Torch: 2.11.0+cu128
+Warning, cannot find cuda-compiled version of RoPE2D, using a slow pytorch version instead
+Model class import: PASS
+Inference import: PASS
+Image-pair utilities import: PASS
+Image-loading utilities import: PASS
+Global alignment import: PASS
+DUSt3R import checkpoint: PASS

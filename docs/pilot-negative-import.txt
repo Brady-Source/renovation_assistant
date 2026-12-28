@@ -1,0 +1,11 @@
+Input checks passed.
+ADDED: negative_20261221_141255 — no target boxes
+ADDED: negative_20261221_141312 — no target boxes
+ADDED: negative_20261221_141330 — no target boxes
+ADDED: negative_20261221_141353 — no target boxes
+ADDED: negative_20261221_141413 — no target boxes
+
+Negatives added: 5
+Manifest rows: 13
+Manifest backup: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/splits/pilot_manifest.before_negatives_20261221_143220_324184.csv
+Negative import checkpoint: PASS

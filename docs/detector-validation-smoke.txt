@@ -1,0 +1,12 @@
+Checkpoint restored. Validation samples: ['wall-chip-03-screw_inserted', 'negative_20261221_141353']
+wall-chip-03-screw_inserted: ground-truth boxes=1, displayed predictions=0
+  No predictions returned above the internal score floor.
+negative_20261221_141353: ground-truth boxes=0, displayed predictions=0
+  No predictions returned above the internal score floor.
+wall-chip-03-screw_inserted: ground-truth boxes=1, displayed predictions=0
+  No predictions returned above the internal score floor.
+  Saved: wall-chip-03-screw_inserted_validation.png
+negative_20261221_141353: ground-truth boxes=0, displayed predictions=0
+  No predictions returned above the internal score floor.
+  Saved: negative_20261221_141353_validation.png
+Validation inference checkpoint: PASS

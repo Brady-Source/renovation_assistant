@@ -1,0 +1,30 @@
+Training images: 9
+Training batches: 9
+Trainable parameters: 17844249
+Step 1/9 — total loss: 1.1211
+Step 2/9 — total loss: 0.2426
+Step 3/9 — total loss: 0.0021
+Step 4/9 — total loss: 0.1516
+Step 5/9 — total loss: 0.2670
+Step 6/9 — total loss: 0.3931
+Step 7/9 — total loss: 0.0038
+Step 8/9 — total loss: 1.2490
+Step 9/9 — total loss: 0.0000
+Mean training loss: 0.3811
+Training-loop time: 10.55 seconds
+Peak PyTorch allocated GPU memory: 832.9 MiB
+Epoch 1/10 — total=0.280735, positive=0.414319, negative=0.0135662
+Epoch 2/10 — total=0.165688, positive=0.234298, negative=0.0284673
+Epoch 3/10 — total=0.128698, positive=0.179235, negative=0.0276247
+Epoch 4/10 — total=0.114767, positive=0.170029, negative=0.00424338
+Epoch 5/10 — total=0.109584, positive=0.154564, negative=0.0196233
+Epoch 6/10 — total=0.11011, positive=0.161732, negative=0.00686679
+Epoch 7/10 — total=0.082715, positive=0.117244, negative=0.0136561
+Epoch 8/10 — total=0.0672899, positive=0.0995349, negative=0.00279981
+Epoch 9/10 — total=0.0684775, positive=0.100972, negative=0.00348804
+Epoch 10/10 — total=0.0628315, positive=0.092868, negative=0.00275833
+Training-loop time: 31.14 seconds
+Peak PyTorch allocated GPU memory: 936.9 MiB
+Training history: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/outputs/metrics/pilot_baseline_10ep.csv
+Saved: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/checkpoints/detector_pilot_baseline_10ep.pt
+Detector training checkpoint: PASS

@@ -1,0 +1,28 @@
+Pilot image size: (1152, 864)
+Model loaded on: cuda:0
+Warming up the detector...
+Warm run 1: 0.033 seconds
+Warm run 2: 0.033 seconds
+Warm run 3: 0.032 seconds
+Warm run 4: 0.032 seconds
+Warm run 5: 0.032 seconds
+Median warmed-up forward pass: 0.032 seconds
+Additional warmed-up forward pass: 0.033 seconds
+Peak PyTorch allocated GPU memory: 437.8 MiB
+cup: 1.00
+clock: 1.00
+chair: 0.99
+bed: 0.99
+potted plant: 0.98
+laptop: 0.97
+cell phone: 0.96
+potted plant: 0.95
+handbag: 0.82
+book: 0.82
+cell phone: 0.81
+book: 0.79
+vase: 0.61
+vase: 0.58
+dining table: 0.55
+Displayed detections: 15
+Saved: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/outputs/detections/pilot_prediction.png

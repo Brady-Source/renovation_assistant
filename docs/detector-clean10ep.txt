@@ -1,0 +1,18 @@
+Training images: 9
+Training batches: 9
+Trainable parameters: 17844249
+Epoch 1/10 — total=0.381154, positive=0.570751, negative=0.00195991
+Epoch 2/10 — total=0.280863, positive=0.414573, negative=0.0134421
+Epoch 3/10 — total=0.164079, positive=0.231694, negative=0.0288475
+Epoch 4/10 — total=0.13047, positive=0.186239, negative=0.018933
+Epoch 5/10 — total=0.115859, positive=0.170399, negative=0.00677848
+Epoch 6/10 — total=0.0996829, positive=0.147237, negative=0.00457532
+Epoch 7/10 — total=0.10599, positive=0.15665, negative=0.00466876
+Epoch 8/10 — total=0.0871439, positive=0.12868, negative=0.00407089
+Epoch 9/10 — total=0.0737395, positive=0.106855, negative=0.00750848
+Epoch 10/10 — total=0.071864, positive=0.10581, negative=0.00397222
+Training-loop time: 34.90 seconds
+Peak PyTorch allocated GPU memory: 832.9 MiB
+Training history: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/outputs/metrics/pilot_clean10ep.csv
+Saved: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/checkpoints/detector_pilot_clean10ep.pt
+Detector training checkpoint: PASS

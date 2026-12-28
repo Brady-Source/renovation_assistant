@@ -1,0 +1,23 @@
+
+wall-chip-03-screw_inserted: {'TP': 1, 'FP': 5, 'FN': 0}
+  score=0.9837, best IoU=0.4830, status=FP
+  score=0.7866, best IoU=0.0000, status=FP
+  score=0.5752, best IoU=0.0000, status=FP
+  score=0.4034, best IoU=0.0000, status=FP
+  score=0.3243, best IoU=0.0000, status=FP
+  score=0.3042, best IoU=0.5726, status=TP
+
+negative_20261221_141353: {'TP': 0, 'FP': 5, 'FN': 0}
+  score=0.7664, best IoU=0.0000, status=FP
+  score=0.6267, best IoU=0.0000, status=FP
+  score=0.3672, best IoU=0.0000, status=FP
+  score=0.3172, best IoU=0.0000, status=FP
+  score=0.2734, best IoU=0.0000, status=FP
+
+Totals: {'TP': 1, 'FP': 10, 'FN': 0}
+Precision: 0.09090909090909091
+Recall: 1.0
+F1: 0.16666666666666666
+Saved: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/outputs/metrics/validation_clean10ep_tiled_fixed.json
+Inference mode: tiled
+False positives per negative image: 5.0

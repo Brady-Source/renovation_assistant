@@ -1,0 +1,2 @@
+Model: naver/DUSt3R_ViTLarge_BaseDecoder_224_linear
+Revision: fd3c21d15d5653493b7d8ae71e268fa60532540c

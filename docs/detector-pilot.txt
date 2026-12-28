@@ -1,0 +1,21 @@
+Pilot image size: (1152, 864)
+Model loaded on: cuda:0
+First forward-pass time: 2.829 seconds
+Peak PyTorch allocated GPU memory: 428.1 MiB
+cup: 1.00
+clock: 1.00
+chair: 0.99
+bed: 0.99
+potted plant: 0.98
+laptop: 0.97
+cell phone: 0.96
+potted plant: 0.95
+handbag: 0.82
+book: 0.82
+cell phone: 0.81
+book: 0.79
+vase: 0.61
+vase: 0.58
+dining table: 0.55
+Displayed detections: 15
+Saved: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/outputs/detections/pilot_prediction.png

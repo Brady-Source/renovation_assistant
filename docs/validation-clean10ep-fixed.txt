@@ -1,0 +1,13 @@
+
+wall-chip-03-screw_inserted: {'TP': 1, 'FP': 1, 'FN': 0}
+  score=0.9177, best IoU=0.6758, status=TP
+  score=0.7290, best IoU=0.2708, status=FP
+
+negative_20261221_141353: {'TP': 0, 'FP': 1, 'FN': 0}
+  score=0.4829, best IoU=0.0000, status=FP
+
+Totals: {'TP': 1, 'FP': 2, 'FN': 0}
+Precision: 0.3333333333333333
+Recall: 1.0
+F1: 0.5
+Saved: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/outputs/metrics/validation_clean10ep_fixed.json

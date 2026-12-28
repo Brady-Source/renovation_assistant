@@ -1,0 +1,21 @@
+Validation passed. Writing processed copies...
+KEPT: Wall-hole-01 — 3 boxes
+KEPT: wall-chip-01-screw_inserted — 1 boxes
+KEPT: wall-chip-02-screw_inserted — 2 boxes
+KEPT: wall-chip-03-screw_inserted — 1 boxes
+KEPT: wall-chip-04-screw_inserted — 1 boxes
+KEPT: wall-chip-05-screw_inserted — 1 boxes
+KEPT: wall-chip_06-screw_inserted — 1 boxes
+KEPT: wall-corner-chip-01 — 1 boxes
+
+Excluded images with no selected targets:
+  Wall-dent-01.json
+  wall-chip-filled-nopaint-01.json
+  wall-chip-filled-nopaint-02-close-up.json
+  wall-dent-02.json
+  wall_corner_crack.json
+
+Retained images: 8
+Retained boxes: 11
+Excluded annotations: 5
+Output: /home/dawns_ubuntu/workspace/CSCI336-Computer-Vision/renovation-assistant/data/processed/pilot_one_class

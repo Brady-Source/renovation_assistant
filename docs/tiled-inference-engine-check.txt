@@ -1,0 +1,4 @@
+Tile coverage: PASS
+Coordinate translation and duplicate merging: PASS
+Empty predictions: PASS
+Tiled inference engine checkpoint: PASS
